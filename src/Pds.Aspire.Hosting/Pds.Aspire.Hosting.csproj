@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Aspire.Hosting" Version="9.4.2" />
+        <PackageReference Include="Microsoft.Kiota.Abstractions" Version="1.19.1" />
+        <PackageReference Include="Microsoft.Kiota.Http.HttpClientLibrary" Version="1.19.1" />
+        <PackageReference Include="Pds.Api.Client" Version="0.0.0-alpha.1.39" />
+    </ItemGroup>
+
+</Project>
